@@ -159,7 +159,7 @@
 - [ ] create a shared teams folder for copyrighted example books (Gunnar)
 - [ ] collect CSS samples (Jonas)
 - [ ] collect EPUB samples (Oscar)
-- [ ] send invite for next meeting (Christian)
+- [X] send invite for next meeting (Christian)
 - [ ] contact author of Blitz  (Christian)
 - [ ] informal survey with the DAISY people (Manfred)
 
