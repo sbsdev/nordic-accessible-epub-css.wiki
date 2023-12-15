@@ -83,7 +83,7 @@
 ** Actions
 *** Send invite
 *** Write RFC
-* [2023-12-15 Fr]
+* Meeting [2023-12-15 Fr]
 ** Attendees
 - [X] Alfred Halldorsson (HBS)
 - [ ] Bart Donders (Dedicon)
@@ -95,7 +95,7 @@
 - [ ] Manfred Muchenberger (SBS)
 - [X] Oscar Lagerstrom Carlsson (MTM)
 ** Agenda
-1. Discuss RFC
+1. Discuss [[https://github.com/sbsdev/nordic-accessible-epub-css/wiki/Nordic-Common-Accessibility-CSS-RFC][RFC]]
 2. Discuss RFC questions
 3. Proposal Manfred
 ** Notes
