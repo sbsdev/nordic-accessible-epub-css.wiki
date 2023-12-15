@@ -5,8 +5,7 @@
 #+OPTIONS: tags:nil tasks:todo toc:nil
 #+EXCLUDE_TAGS: noexport
 
-* Nordic Accessibility CSS working group scoping meeting
-[2023-11-22 Mi]
+* Scoping Meeting [2023-11-22 Mi]
 ** Attendees
 - [ ] Alfred Halldorsson (HBS)
 - [ ] Bart Donders (Dedicon)
@@ -87,8 +86,7 @@
 ** Actions
 *** Send invite
 *** Write RFC
-* Nordic Accessibility CSS working group meeting
-[2023-12-15 Fr]
+* [2023-12-15 Fr]
 ** Attendees
 - [X] Alfred Halldorsson (HBS)
 - [ ] Bart Donders (Dedicon)
