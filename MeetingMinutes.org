@@ -28,7 +28,7 @@
 ** Notes
 *** Use cases
 - SBS
-  - would like a common nordic css
+  - would like a common nordic CSS
   - support from app developers
     - more leverage with Dolphin
     - publishers
@@ -57,7 +57,7 @@
   - problematic to leave it to the reading system
   - set *relative sizes*
   - no default style for elements we have
-    - epub-type attributes
+    - EPUB-type attributes
     - roles
   - not distributing EPUBs yet
   - have something from SPSM
@@ -74,7 +74,7 @@
 *** Common interests
 - there is an overlap of interests between the agencies
 *** deliverable
-- [X] do a small writeup
+- [X] do a small write up
   - RFC/project proposal
 - a custom CSS
   - is this even possible?
@@ -105,11 +105,66 @@
 3. Proposal Manfred
 ** Notes
 *** Discuss RFC
+- HBS likes Plan A
+- Jonas likes Plan B because
+  - requirements for Plan A are most of the work anyway
+  - the required profile is hard to come by. You need to know:
+    - CSS
+    - EPUB
+    - Accessibility
+- Oscar looked at Blitz and thinks it is too big
+- we need sample books
+- invite Nota to a meeting
+  - to see their CSS
+
 *** Discuss RFC questions
+**** Focus
+- The focus is not just to provide styling for the elements that are
+  unique to the Nordic Ebooks.
+- The focus is to provide a visual representation of the book that
+  makes it easy to read, i.e. so we want to have a unified styling for
+  the whole book including the elements specific to the Nordic
+  guidelines.
+
+**** Responsive
+- We probably do not really need a responsive CSS in the sense that we
+  should do media queries
+  - we might want to adapt to the screen size
+  - OTOH we might want to leave this to the reading system
+- it can be problematic to rearrange the content of you switch your
+  device from vertical to horizontal
+
+**** What is accessible CSS anyway?
+- not necessarily for blind people
+- about visual decluttering
+- indentation of paragraphs
+- typesets
+- visually separate captions from body text
+- good visibility
+
+**** Who has enough know-how?
+- Jonas has worked for a publisher before, has looked at many CSS of
+  commercial Ebooks and is quite confident in CSS
+
 *** Proposal Manfred
+- Manfred would like to take a step back and do an informal survey
+  with the DAISY people to find out if there are any similar effort or
+  if there are prior efforts that go in the same direction. He will
+  ask Richard, George and Avneesh
+
+*** Sample Books and CSS
+- Oscar has a sample book that contains most of the relevant elements
+  - he will send it to the list
+- Jonas will collect sample CSS
+
 ** Next meeting
 - [2024-01-25 Do 13:30]
-- [X] Send an invite
-** Actions
-
+** Action items
+- [X] create a +private+ public repo (Christian)
+- [ ] create a shared teams folder for copyrighted example books (Gunnar)
+- [ ] collect CSS samples (Jonas)
+- [ ] collect EPUB samples (Oscar)
+- [ ] send invite for next meeting (Christian)
+- [ ] contact author of Blitz  (Christian)
+- [ ] informal survey with the DAISY people (Manfred)
 
