@@ -1,0 +1,133 @@
+#+title: Nordic Common Accessibility CSS RFC
+#+date: <2023-11-22 Mi>
+#+author: Christian Egli
+#+email: christian.egli@sbs.ch
+#+language: en
+#+select_tags: export
+#+exclude_tags: noexport
+#+creator: Emacs 29.1 (Org mode 9.6.13)
+#+cite_export:
+
+* Abstract
+
+This RFC proposes the adoption of a set of common CSS rules and
+practices to improve the reading experience of the EPUBs distributed
+by the Nordic agencies by enhancing the accessibility. The goal is to
+establish a standardized approach to styling ebooks that aligns with
+the principles of inclusive design and addresses the needs of users of
+the Nordic agencies.
+
+* Motivation
+
+Accessibility is a critical aspect of an inclusive EPUB reading
+experience. Many EPUBs lack consistent styling for accessibility,
+leading to challenges for users, including those with disabilities.
+
+Adopting a well tested, common set of CSS rules will contribute to
+more accessible and user-friendly ebooks.
+
+By establishing a set of CSS rules for accessibility, we aim to:
+
+- *Facilitate Collaboration*: Foster collaboration among Nordic
+  agencies by adopting a shared approach to web accessibility.
+- *Align with Nordic Guidelines*: Support all elements and classes of
+  the Nordic EPUB 3 guidelines and the DAISY standards above and
+  beyond of what the [[https://html.spec.whatwg.org/multipage/][standard EPUB HTML5]] and [[https://www.w3.org/WAI/standards-guidelines/wcag/][WCAG]] provides.
+- *Create leverage*: By using a set of CSS rules the Nordic agencies
+  will have more leverage with providers of reading systems to 
+
+* Proposal
+
+** Plan A
+
+It is easy to set up a common repository and set up a workflow to
+generate a CSS that is a continuation and an amalgamation of some
+existing CSS rules out there.
+
+However to do this while taking into account accessibility, different
+screen sizes and different reading systems, is a more serious
+endeavor. This requires deep CSS and publishing know-how. There are
+people that have worked in this domain for years and I would argue
+that we should tap into their expertise.
+
+So I propose that we define the requirements, i.e. what we want from
+the Nordic Common Accessibility CSS. We then hand this off to a
+professional for implementation. Someone like the author[fn:1] of the
+(abandoned) [[http://friendsofepub.github.io/Blitz/][Blitz eBook CSS framework]] might be well suited for the
+task.
+
+** Plan B
+
+On the other side of the make-or-buy spectrum is making the CSS
+in house:
+
+1. Create a shared repository to host code, artifacts and maintain
+   open issues.
+2. Improve on existing CSS rules like the ones from MTM for example.
+3. Optionally we could try to resurrect the Blitz eBook CSS framework
+   ourselves
+4. Use a modern CSS pre-processor, such as [[https://sass-lang.com/][Sass]] for example, to reduce
+   the amount of boiler-plate and enable an extension mechanism.
+5. Develop a simple, modular and extensible set of CSS rules
+
+* Adoption Plan
+
+Adoption is voluntarily. The Nordic agencies are encouraged to adopt
+the proposed CSS rules in their projects. An extension path will be
+provided so that the agencies can benefit from the common CSS and yet
+still easily add their local modifications, taking into account
+regional preferences.
+
+* Drawbacks and Considerations
+
+There is no one-size-fits-all solution for accessibility. Some users
+might benefit from a certain CSS rule. This in turn might worsen the
+reading experience for another user. Use data from user testing, when
+available, instead of second guessing. Above all try to leave as much
+of the styling to the reading system where the user can choose their
+individual settings.
+
+As with any joint effort that is concerned with styling there is
+always the danger of [[https://en.wikipedia.org/wiki/Law_of_triviality][bike-shedding]], i.e. to spend a lot of time on
+about relatively minor but easy-to-grasp issues.
+
+* Conclusion
+
+The adoption of a Nordic Common Accessibility CSS will contribute to
+an improved reading experience for users in the Nordic region. It will
+also result in more robust and well-tested CSS for ebooks due to wider
+reach and synergies between the agencies. Thirdly it will provide
+leverage for the agencies with the providers of reading systems.
+
+* Open questions
+
+** Focus
+Is this about a common styling of the ebooks? Or is it just about
+providing styles for the elements specific to the DAISY standards and
+the Nordic guidelines that go beyond HTML5?
+
+** Responsive
+Should the CSS be responsive, i.e. adapt to screen size? Then maybe it
+should be based on an existing CSS framework (maybe a trimmed down
+version of [[https://bulma.io/][Bulma]]?)
+
+** Who has enough know-how?
+Who has enough (CSS) know-how to pull this off?
+- To produce a simple CSS is not hard, but to create something good
+  enough requires more CSS know-how than I currently have.
+- Make or buy?
+
+** Prior art
+The [[http://friendsofepub.github.io/Blitz/][Blitz eBook CSS framework]] seems quite interesting and seems to
+address a lot of our issues. Why was it [[http://friendsofepub.github.io/Blitz/documentation/currentState.html][abandoned]]?
+
+* References
+- [[https://medium.com/@jiminypan/so-af252cb7e6e6][How the Blitz framework was born]] by Jiminy Panoz, the author of
+  Blitz and Readium-CSS
+- [[https://bnctechforum.ca/sessions/jiminy-and-daves-excellent-css-adventure/][Jiminy and Dave’s excellent CSS adventure]] by Dave Cramer and Jiminy
+  Panoz
+
+* Footnotes                                                        :noexport:
+
+[fn:1] although he mentions on [[http://jiminy.chapalpanoz.com/][his website]] that he is busy in other
+projects and has no capacity to take anything on
