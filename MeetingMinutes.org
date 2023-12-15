@@ -1,6 +1,3 @@
-#+TITLE: Meeting minutes
-#+AUTHOR: Christian Egli
-#+EMAIL: christian.egli@sbs.ch
 #+LANGUAGE: en
 #+OPTIONS: tags:nil tasks:todo toc:nil
 #+EXCLUDE_TAGS: noexport
