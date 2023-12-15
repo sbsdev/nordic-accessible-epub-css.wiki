@@ -1,0 +1,115 @@
+#+TITLE: Meeting minutes
+#+AUTHOR: Christian Egli
+#+EMAIL: christian.egli@sbs.ch
+#+LANGUAGE: en
+#+OPTIONS: tags:nil tasks:todo toc:nil
+#+EXCLUDE_TAGS: noexport
+
+* Nordic Accessibility CSS working group scoping meeting
+[2023-11-22 Mi]
+** Attendees
+- [ ] Alfred Halldorsson (HBS)
+- [ ] Bart Donders (Dedicon)
+- [X] Christian Egli (SBS)
+- [ ] Gaute Ronningen (NLB)
+- [X] Gunnar Grimsson (HBS)
+- [X] Jonas Lillqvist (Celia)
+- [X] Jostein Austvik Jacobsen (NLB)
+- [X] Manfred Muchenberger (SBS)
+- [X] Oscar Lagerstrom Carlsson (MTM)
+** Agenda
+1. Intro round
+2. Use cases
+   - What do you use the a11y CSS for?
+   - Where would you like to take it?
+3. Common interests?
+4. Possible deliverable?
+5. Possible involvement
+** Notes
+*** Use cases
+- SBS
+  - would like a common nordic css
+  - support from app developers
+    - more leverage with Dolphin
+    - publishers
+    - maybe even tools (pipeline)
+  - [[https://www.colibrio.com/][Colibrio Reader]] is using the CSS from the book
+    - like most players
+- MTM
+  - use a CSS in their EPUBs
+  - sentence highlighting
+  - overhaul
+    - there might be things we might miss out
+    - to pass ace validation
+  - EBraille (plain book)
+- HBS
+  - Nota SW
+  - legacy CSS
+- NLB
+  - distribute Ebooks
+  - worked on CSS
+  - hired an agency
+  - started from scratch
+  - based on bootstrap
+  - would like to have a smaller solution
+  - Readium player
+- Celia
+  - problematic to leave it to the reading system
+  - set *relative sizes*
+  - no default style for elements we have
+    - epub-type attributes
+    - roles
+  - not distributing EPUBs yet
+  - have something from SPSM
+  - have an extensive CSS for DAISY books
+  - Jonas going to work on CSS
+    - maybe next year
+- There are a11y best practices for websites
+  - might be worth looking at
+- NLB did a11y testing on books
+- MTM has UX experts
+- NLB has a service designer
+- might need to make the CSS configurable
+  - agency specific versions
+*** Common interests
+- there is an overlap of interests between the agencies
+*** deliverable
+- [X] do a small writeup
+  - RFC/project proposal
+- a custom CSS
+  - is this even possible?
+  - at least a common ground
+  - as common as possible
+  - a baseline
+** Next meeting
+- [2023-12-15 Fr 13:30]
+- [X] Send an invite
+** Actions
+*** Send invite
+*** Write RFC
+* Nordic Accessibility CSS working group meeting
+[2023-12-15 Fr]
+** Attendees
+- [X] Alfred Halldorsson (HBS)
+- [ ] Bart Donders (Dedicon)
+- [X] Christian Egli (SBS)
+- [ ] Gaute Ronningen (NLB)
+- [X] Gunnar Grimsson (HBS)
+- [X] Jonas Lillqvist (Celia)
+- [X] Jostein Austvik Jacobsen (NLB)
+- [ ] Manfred Muchenberger (SBS)
+- [X] Oscar Lagerstrom Carlsson (MTM)
+** Agenda
+1. Discuss RFC
+2. Discuss RFC questions
+3. Proposal Manfred
+** Notes
+*** Discuss RFC
+*** Discuss RFC questions
+*** Proposal Manfred
+** Next meeting
+- [2024-01-25 Do 13:30]
+- [X] Send an invite
+** Actions
+
+
