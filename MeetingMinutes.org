@@ -156,10 +156,107 @@
 - [2024-01-25 Do 13:30]
 ** Action items
 - [X] create a +private+ public repo (Christian)
-- [ ] create a shared teams folder for copyrighted example books (Gunnar)
+- [X] create a shared teams folder for copyrighted example books (Gunnar)
 - [ ] collect CSS samples (Jonas)
-- [ ] collect EPUB samples (Oscar)
+- [X] collect EPUB samples (Oscar)
 - [X] send invite for next meeting (Christian)
-- [ ] contact author of Blitz  (Christian)
-- [ ] informal survey with the DAISY people (Manfred)
+- [X] contact the author of Blitz  (Christian)
+- [X] informal survey with the DAISY people (Manfred)
 
+* Meeting [2024-01-25 Do]
+** Attendees
+- [ ] Alfred Halldorsson (HBS)
+- [ ] Bart Donders (Dedicon)
+- [X] Christian Egli (SBS)
+- [ ] Gaute Ronningen (NLB)
+- [ ] Gunnar Grimsson (HBS)
+- [X] Jonas Lillqvist (Celia)
+- [X] Jostein Austvik Jacobsen (NLB)
+- [ ] Manfred Muchenberger (SBS)
+- [ ] Oscar Lagerstrom Carlsson (MTM)
+** Agenda
+1. Status action items
+2. Relationship with UX group
+3. Next steps
+4. Next meeting
+
+** Notes
+*** Status Action items
+- a public repo has been created
+- Christian contacted Jiminy Panoz and asked if he knew anyone who
+  could help us with the Blitz EBook Framework
+  - responded says, he'll ask around
+  - "someone who knows LESS CSS in addition to accessibility could get
+    off to a good start"
+  - "Not that much has changed [since 2020]"
+  - "Testing is the major piece of work"
+- Manfred asked with the DAISY people about similar efforts
+  - Avneesh:
+    - There were some efforts of developing CSS best practices in EPUB
+      community group some years ago, but there was no traction.
+    - Publishers develop CSS as per their target reading systems.
+      Every reading system (especially the walled garden ones) has
+      their own limitation for rendering content. So, they craft CSS
+      accordingly.
+    - If your focus is CSS for DAISY members, which are recreating
+      publications in accessible format, then some common CSS best
+      practices can be developed.
+    - There is a possibility of having this group work in TIES working
+      group also, especially if we are looking at global focus.
+  - Matt
+    - I don’t personally know of such an effort
+    - I did put together a [[https://kb.daisy.org/publishing/docs/css/reference.html][list of issues]] to consider for CSS 2.1
+      properties in the [[https://kb.daisy.org/publishing/docs/][Accessible Publishing Knowledge Base]]
+      - The page doesn’t try to tell you what values to use for each
+	property as there are many ways you can make content conform
+	(that’s generally why publishers do their own thing for CSS). It
+	also doesn’t try to cover all of CSS, as the number of modules
+	is daunting, but maybe it can help you getting started.
+      - There is also the page on [[https://kb.daisy.org/publishing/docs/css][CSS topics]]
+  - Richard
+    - At times I have leveraged the [[https://friendsofepub.github.io/Blitz/documentation/docs.html][Blitz framework]] from Jiminy Panoz:
+      An eBook Framework (CSS + template)
+    - This project was archived in 2020 but there is good information
+      there.
+    - You have a good network of organizations there already. I
+      believe it would also be useful to explore this question for the
+      CSS used in France and Canada for their EPUB distribution. I
+      will reach out.
+- Gunnar created a [[https://mtmtpb.sharepoint.com/:f:/r/sites/NordicproductionandITgroup/Delade%20dokument/General/Example%20books?csf=1&web=1&e=ViEFDo][shared folder]]
+- Oscar sent some EPUB samples
+- Jonas sent some EPUBs containing CSS
+*** Relationship with the Nordic UX group
+- we will coordinate with them
+- but we should be further in the process before reaching out to them
+- inform them of our plans
+*** Discussion on next steps
+- The [[https://kb.daisy.org/publishing/docs/css/reference.html][list of issues]] from and the [[https://kb.daisy.org/publishing/docs/css][CSS topics]] from Matt give some
+  hints, but they do not cover all the issues:
+  - visual styling
+    - font choice
+    - how to convey the structure of a book
+- The books that Jonas provided are Open Access books from Helsinky
+  University Press that he is currently auditing and a book that has
+  been audited by Benetech.
+- Jonas is reluctant to use the Blitz framework
+  - has to match the books we produce (Nordic guidelines)
+  - [[https://lesscss.org/][less]] might bring too much complexity (as opposed to plain CSS)
+  - Christian and Jostein think less is OK
+  - maybe just take the best things from Blitz?
+- Jonas is auditing some documents for accessibility and has written a
+  document (in finish) on the requirements
+  - will translate it into English
+  - Christian and Jonas will have a call on [2024-02-26 Mo 14:30 CET]
+    to discuss this document
+*** Next steps
+- [ ] Extract the (important) CSS from the samples EPUBs (Jonas)
+- [ ] Create a document outlining the best practices for accessible CSS? (Jonas+Christian)
+  - use experience from auditing
+  - use extracts from Matts [[https://kb.daisy.org/publishing/docs/css/reference.html][list of issues]] and the [[https://kb.daisy.org/publishing/docs/css][]CSS topics]]
+- [ ] Survey all CSS files (everyone)
+  - [[https://github.com/sbsdev/nordic-accessible-epub-css/blob/main/samples/mtm.css][MTM.css]]
+  - [[https://github.com/FriendsOfEpub/Blitz/blob/master/Blitz_framework/CSS/blitz.css][blitz.css]]
+  - two SLS CSS files
+  - see how they align with best practices from above
+** Next meeting
+- [2024-02-29 Do 13:30 CET]
