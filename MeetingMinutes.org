@@ -99,6 +99,7 @@
   - [[https://github.com/FriendsOfEpub/Blitz/blob/master/Blitz_framework/CSS/blitz.css][blitz.css]]
   - two SLS CSS files
   - see how they align with best practices from above
+- [ ] Follow up with Jiminy Panoz (Christian)
 * Meeting [2023-12-15 Fr]
 ** Attendees
 - [X] Alfred Halldorsson (HBS)
