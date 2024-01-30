@@ -100,7 +100,8 @@
   - two SLS CSS files
   - see how they align with best practices from above
 - [ ] Follow up with Jiminy Panoz (Christian)
-- [ ] Ask Daniel (Nota) for their CSS (Christian)
+- [X] Ask Daniel (Nota) for their CSS (Christian)
+  - https://github.com/sbsdev/nordic-accessible-epub-css/blob/main/samples/nota.css
 * Meeting [2023-12-15 Fr]
 ** Attendees
 - [X] Alfred Halldorsson (HBS)
