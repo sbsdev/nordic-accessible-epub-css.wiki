@@ -2,6 +2,52 @@
 #+OPTIONS: tags:nil tasks:todo toc:nil
 #+EXCLUDE_TAGS: noexport
 
+* Meeting [2024-02-29 Do]
+** Attendees
+- [X] Alfred Halldorsson (HBS)
+- [ ] Bart Donders (Dedicon)
+- [X] Christian Egli (SBS)
+- [ ] Gaute Ronningen (NLB)
+- [X] Gunnar Grimsson (HBS)
+- [X] Jonas Lillqvist (Celia)
+- [ ] Jostein Austvik Jacobsen (NLB)
+- [X] Manfred Muchenberger (SBS)
+- [X] Oscar Lagerstrom Carlsson (MTM)
+** Agenda
+1. Status action items
+2. Document from Jonas
+3. Next steps
+4. Next meeting
+
+** Notes
+*** Guidelines document by Jonas
+- Jonas sent two documents to the list
+- why is "responsive" not on the list
+  - this is more important on the web than for EPUB
+  - "reflow" should cover the most important parts of responsive
+  - tables are already somewhat responsive
+- make content stand out
+  - figcation
+  - content that we have in our books
+    - which elements do we need to support?
+    - Jonas says that the MTM CSS has most elements and classes
+      covered
+- Jonas is willing to extend the guidelines document
+  - with the elements from the nordic guidelines that will need
+    coverage in the CSS
+  - Jonas and Oscar will present a more fleshed out version of the
+    guidelines at the next meeting
+*** Status Action items
+- Jiminy Panoz recommends Gautier Chomel as an possible contact to
+  revive Blitz
+- Chomel Gautier is certainly a high profile name
+** Next meeting
+- [2024-03-21 Do 14:00]
+- Gunnar will send the invite
+** Action items
+- [ ] Send invite for next meeting (Gunnar)
+- [ ] Extend the Guidelines for accessible CSS (Jonas + Oscar)
+
 * Meeting [2024-02-26 Mo]
 ** Attendees
 - [ ] Alfred Halldorsson (HBS)
@@ -63,8 +109,8 @@ the Web Content Accessibility Guidelines define some criterions:
   - "he knows a lot about a11y"
 
 ** Action items
-- [ ] Send a draft of the best practices to the list (Jonas)
-- [ ] Put CSS samples into the repo (Jonas)
+- [X] Send a draft of the best practices to the list (Jonas)
+- [X] Put CSS samples into the repo (Jonas)
 
 * Meeting [2024-01-25 Do]
 ** Attendees
@@ -154,16 +200,16 @@ the Web Content Accessibility Guidelines define some criterions:
 ** Next meeting
 - [2024-02-29 Do 13:30 CET]
 ** Action items
-- [ ] Extract the (important) CSS from the samples EPUBs (Jonas)
-- [ ] Create a document outlining the best practices for accessible CSS? (Jonas+Christian)
+- [X] Extract the (important) CSS from the samples EPUBs (Jonas)
+- [X] Create a document outlining the best practices for accessible CSS? (Jonas+Christian)
   - use experience from auditing
-  - use extracts from Matts [[https://kb.daisy.org/publishing/docs/css/reference.html][list of issues]] and the [[https://kb.daisy.org/publishing/docs/css][]CSS topics]]
+  - use extracts from Matts [[https://kb.daisy.org/publishing/docs/css/reference.html][list of issues]] and the [[https://kb.daisy.org/publishing/docs/css][CSS topics]]
 - [ ] Survey all CSS files (everyone)
   - [[https://github.com/sbsdev/nordic-accessible-epub-css/blob/main/samples/mtm.css][MTM.css]]
   - [[https://github.com/FriendsOfEpub/Blitz/blob/master/Blitz_framework/CSS/blitz.css][blitz.css]]
   - two SLS CSS files
   - see how they align with best practices from above
-- [ ] Follow up with Jiminy Panoz (Christian)
+- [X] Follow up with Jiminy Panoz (Christian)
 - [X] Ask Daniel (Nota) for their CSS (Christian)
   - https://github.com/sbsdev/nordic-accessible-epub-css/blob/main/samples/nota.css
 
