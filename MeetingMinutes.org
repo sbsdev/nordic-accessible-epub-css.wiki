@@ -2,6 +2,53 @@
 #+OPTIONS: tags:nil tasks:todo toc:nil
 #+EXCLUDE_TAGS: noexport
 
+* Meeting [2024-04-04 Do]
+** Attendees
+- [ ] Alfred Halldorsson (HBS)
+- [ ] Bart Donders (Dedicon)
+- [X] Christian Egli (SBS)
+- [ ] Gaute Ronningen (NLB)
+- [ ] Gunnar Grimsson (HBS)
+- [X] Jonas Lillqvist (Celia)
+- [ ] Jostein Austvik Jacobsen (NLB)
+- [ ] Manfred Muchenberger (SBS)
+- [X] Oscar Lagerstrom Carlsson (MTM)
+** Agenda
+1. Status action items
+2. Guidelines
+3. Next steps
+4. Next meeting
+
+** Notes
+*** Guidelines
+- Jonas and Oscar had a meeting to work on it
+- walk-through of the document
+  - images
+    - there should be a basic rule for images
+      - limit to 100%
+      - do not extend beyond the view-port
+      - maybe also limit the height to the view-port height
+    - might need specific classes for different sized images
+- Linda from MTM is also working on the MTM CSS
+  - we might want to bring her in
+*** Next steps
+- Christian thought that once we have the guidelines we can then take
+  any existing CSS framework ([[https://friendsofepub.github.io/Blitz/][Blitz]] or [[https://picocss.com/][picoCSS]]) and see how they fare
+  against the requirements laid out in the guidelines. But we really
+  have two options:
+  1. trim an existing CSS framework to our requirements
+  2. extend the existing (MTM) CSS  to meet our requirements
+- MTM is converting a government directive on Accessibility to an EPUB
+  and have hired a CSS agency specifically for that. The EPUB will be
+  delivered this week and we should definitely have a look at the CSS.
+- We will have another meeting to specifically work on the guidelines
+  document (at [2024-04-25 Do 14:00])
+** Next meeting
+- [2024-04-25 Do 13:00]
+** Action items
+- [ ] send a mail to the list with the meeting minutes and the date of
+  the next meeting
+
 * Meeting [2024-02-29 Do]
 ** Attendees
 - [X] Alfred Halldorsson (HBS)
@@ -27,7 +74,7 @@
   - "reflow" should cover the most important parts of responsive
   - tables are already somewhat responsive
 - make content stand out
-  - figcation
+  - figcaption
   - content that we have in our books
     - which elements do we need to support?
     - Jonas says that the MTM CSS has most elements and classes
