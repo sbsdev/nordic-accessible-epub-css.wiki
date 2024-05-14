@@ -2,6 +2,73 @@
 #+OPTIONS: tags:nil tasks:todo toc:nil
 #+EXCLUDE_TAGS: noexport
 
+* Meeting [2024-05-14 Di]
+** Attendees
+- [ ] Alfred Halldorsson (HBS)
+- [ ] Bart Donders (Dedicon)
+- [X] Christian Egli (SBS)
+- [ ] Gaute Ronningen (NLB)
+- [ ] Gunnar Grimsson (HBS)
+- [X] Jonas Lillqvist (Celia)
+- [ ] Jostein Austvik Jacobsen (NLB)
+- [ ] Manfred Muchenberger (SBS)
+- [X] Oscar Lagerstrom Carlsson (MTM)
+- [X] Linda Lindhé (MTM)
+** Agenda
+1. Status action items
+2. Guidelines
+3. Next meeting
+
+** Notes
+*** Guidelines
+- MTM teams folder
+  - [[https://teams.microsoft.com/l/message/19:meeting_YmFmZGIyOTQtNWFlOS00Y2I2LWJlYTMtZmEyY2U2YjhkYWFj@thread.v2/1715672193648?context=%7B%22contextType%22%3A%22chat%22%7D][link to document]]
+- Status?
+  - document is a good start
+  - needs some more work
+**** Go through document
+- Oscar will take notes
+- Jonas will write a paragraph on the purpose of the document
+- "General guidelines for accessible CSS"
+  - introduce what follows next: a list of elements
+- Headings
+  - need to stand out
+  - hierarchy needs to be clear
+  - define this at a very broad general level
+    - without fixing any unnecessary detail
+- Body text typography
+  - not really any requirements
+  - recommend to use spacing instead of first line indent for paragraphs
+- Other block elements
+  - Blockquote + Poems
+    - need to stand out
+    - there can be handling for poem ~line~ and ~linegroup~
+  - Computer code
+    - needs to stand out
+    - preserve line breaks
+    - possibly a horizontal scroll bar
+  - Footnotes
+    - need to stand out
+    - make it clear that it is less important than body text
+      - make the text hierarchy clear
+  - Figure captions and figure descriptions
+    - need to stand out (from body text)
+    - move this section to the end and have it be followed by the image section
+    - placement of the caption is the responsibility of the html
+      - don't try to do it in the CSS
+    - spacing so that it is cloer to the image than to the body text
+    - keep cation and image together
+    - image description inside a box
+      - to make it clear that this is secondary content
+- Oscar will improve the document and add things in
+*** Next steps
+- We will have another meeting to specifically work on the guidelines
+  document (at [2024-05-21 Di 09:30])
+** Next meeting
+- [2024-05-21 Di 09:30]
+** Action items
+- [ ] Improve document (Oscar)
+- [ ] will write a paragraph on the purpose of the document (Jonas)
 * Meeting [2024-04-04 Do]
 ** Attendees
 - [ ] Alfred Halldorsson (HBS)
