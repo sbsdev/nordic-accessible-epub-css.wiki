@@ -2,6 +2,46 @@
 #+OPTIONS: tags:nil tasks:todo toc:nil
 #+EXCLUDE_TAGS: noexport
 
+* Meeting [2024-05-29 Mi]
+** Attendees
+- [ ] Alfred Halldorsson (HBS)
+- [ ] Bart Donders (Dedicon)
+- [X] Christian Egli (SBS)
+- [ ] Gaute Ronningen (NLB)
+- [ ] Gunnar Grimsson (HBS)
+- [X] Jonas Lillqvist (Celia)
+- [ ] Jostein Austvik Jacobsen (NLB)
+- [ ] Manfred Muchenberger (SBS)
+- [X] Oscar Lagerstrom Carlsson (MTM)
+- [X] Linda Lindhé (MTM)
+** Agenda
+1. Status action items
+2. Guidelines
+3. Next meeting
+
+** Notes
+*** General questions
+- Is left indent generally OK?
+  - in particular blockquotes are left indented is that OK
+  - yes, we have no problem with indents
+- italics for blockquotes
+  - in general italics for longer passages should be avoided
+  - so do not make blockquotes italic
+- ~<sup>~ is not used for footnote refs
+  - is that fine for screen readers
+  - yes, as ~<sup>~ doesn't express any semantic meaning anyway
+- CSS should be labeled "examples" instead of "suggestions"
+*** Document
+- We worked through all elements up until "Computer code examples"
+*** Tables
+should have
+- visible grid
+- scrollbar
+- header cells and caption should stand out
+** Next meeting
+- [2024-06-07 Fr 10:00]
+** Action items
+- [ ] Improve document (Oscar)
 * Meeting [2024-05-14 Di]
 ** Attendees
 - [ ] Alfred Halldorsson (HBS)
