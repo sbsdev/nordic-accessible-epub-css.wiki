@@ -2,6 +2,57 @@
 #+OPTIONS: tags:nil tasks:todo toc:nil
 #+EXCLUDE_TAGS: noexport
 
+* Meeting [2024-06-07 Fr]
+** Attendees
+- [ ] Alfred Halldorsson (HBS)
+- [ ] Bart Donders (Dedicon)
+- [X] Christian Egli (SBS)
+- [ ] Gaute Ronningen (NLB)
+- [ ] Gunnar Grimsson (HBS)
+- [X] Jonas Lillqvist (Celia)
+- [ ] Jostein Austvik Jacobsen (NLB)
+- [ ] Manfred Muchenberger (SBS)
+- [X] Oscar Lagerstrom Carlsson (MTM)
+- [X] Linda Lindhé (MTM)
+** Agenda
+1. Status action items
+2. Guidelines
+3. Next meeting
+
+** Notes
+- what is left?
+  - tables
+*** Status
+- Jonas worked on poem CSS examples
+  - has considerations for nested poems and Blockquote within poems
+  - looks good
+- Jonas worked on line numbers
+  - [ ] test the example CSS
+*** Tables
+- What do we wan from tables?
+  - basically a grid
+  - heading cell s should stand our
+- Captions
+  - should stand out
+  - we need examples for table captions
+  - [ ] Linda will dig up some examples
+- [ ] Look at real books (from the MTM dataset) for table examples
+*** CSS Reset
+- Blitz has a CSS reset
+- why don't we?
+- a reset forces you to define absolutely everything
+- is maybe not needed
+*** Details element
+- is not used at the moment
+- drop from document
+** Next tasks
+- images
+- end notes
+  - Jonas will look up exampes
+** Next meeting
+- [2024-06-18 Di 10:00]
+** Action items
+- [ ] Improve document (Oscar)
 * Meeting [2024-05-29 Mi]
 ** Attendees
 - [ ] Alfred Halldorsson (HBS)
