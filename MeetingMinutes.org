@@ -2,6 +2,58 @@
 #+OPTIONS: tags:nil tasks:todo toc:nil
 #+EXCLUDE_TAGS: noexport
 
+* Meeting [2024-06-18 Di]
+** Attendees
+- [ ] Alfred Halldorsson (HBS)
+- [ ] Bart Donders (Dedicon)
+- [X] Christian Egli (SBS)
+- [ ] Gaute Ronningen (NLB)
+- [ ] Gunnar Grimsson (HBS)
+- [X] Jonas Lillqvist (Celia)
+- [ ] Jostein Austvik Jacobsen (NLB)
+- [ ] Manfred Muchenberger (SBS)
+- [X] Oscar Lagerstrom Carlsson (MTM)
+- [X] Linda Lindhé (MTM)
+** Agenda
+1. Status action items
+2. Guidelines
+3. Next meeting
+
+** Notes
+*** Status
+*** Tables
+- Looked at real books (from the MTM dataset and also from Jonas) for
+  table examples
+- tables should be left aligned
+- borders should be collapsed
+- captions should be left aligned
+  - maybe even bold
+- (column) headers should be left aligned
+- all cells should be vertical aligned to the top
+- paragraph margin inside table cells should be dropped
+  - might need something like ~td p + td p { }~
+**** Grid
+- does a grid make the table more accessible?
+  - we don't know
+  - grid-less tables look better for small tables
+  - keep both options
+- Jonas has border-less tables in some of his example books
+  - [ ] he will put it in the teams example folder
+*** End notes and noterefs
+- Jonas shows his end notes example book and CSS
+  - looks good
+  - similar in styling to normal links
+  - not inside a box like the MTM CSS
+  - everyone seems to like the link styling for noterefs better
+- should noterefs be moved to the section on footnotes?
+  - the document currently is divided by inline and block elements
+  - if we'd move noterefs we'd also have to move some other stuff
+  - leave as is for now
+** Next tasks
+- images
+** Next meeting
+- [2024-08-13 Di 10:00]
+** Action items
 * Meeting [2024-06-07 Fr]
 ** Attendees
 - [ ] Alfred Halldorsson (HBS)
@@ -24,7 +76,7 @@
   - tables
 *** Status
 - Jonas worked on poem CSS examples
-  - has considerations for nested poems and Blockquote within poems
+  - has considerations for nested poems and blockquotes within poems
   - looks good
 - Jonas worked on line numbers
   - [ ] test the example CSS
@@ -44,11 +96,11 @@
 - is maybe not needed
 *** Details element
 - is not used at the moment
-- drop from document
+- [ ] drop from document
 ** Next tasks
 - images
 - end notes
-  - Jonas will look up exampes
+  - Jonas will look up examples
 ** Next meeting
 - [2024-06-18 Di 10:00]
 ** Action items
@@ -87,7 +139,7 @@
 *** Tables
 should have
 - visible grid
-- scrollbar
+- scroll bar
 - header cells and caption should stand out
 ** Next meeting
 - [2024-06-07 Fr 10:00]
@@ -145,9 +197,9 @@ should have
   - Figure captions and figure descriptions
     - need to stand out (from body text)
     - move this section to the end and have it be followed by the image section
-    - placement of the caption is the responsibility of the html
+    - placement of the caption is the responsibility of the HTML
       - don't try to do it in the CSS
-    - spacing so that it is cloer to the image than to the body text
+    - spacing so that it is closer to the image than to the body text
     - keep cation and image together
     - image description inside a box
       - to make it clear that this is secondary content
@@ -238,7 +290,7 @@ should have
     - Jonas says that the MTM CSS has most elements and classes
       covered
 - Jonas is willing to extend the guidelines document
-  - with the elements from the nordic guidelines that will need
+  - with the elements from the Nordic guidelines that will need
     coverage in the CSS
   - Jonas and Oscar will present a more fleshed out version of the
     guidelines at the next meeting
@@ -272,14 +324,14 @@ should have
 ** Notes
 *** Accessible CSS and WCAG
 WCAG and resources such the Daisy Knowledge Base have fairly little to
-say about CSS and styling. There are some WCAG success criterions and
-techniques that cover specific issues (e.g. link styling, colour
+say about CSS and styling. There are some WCAG success criterion and
+techniques that cover specific issues (e.g. link styling, color
 contrast of text and background, allowing for text reflow), but
 typography and layout are mostly not covered, except for success
 criterion 1.4.8 Visual presentation, which is level AAA.
 
-*** WCAG criterions relevant to e-book CCS and styling
-the Web Content Accessibility Guidelines define some criterions:
+*** WCAG criterion relevant to e-book CSS and styling
+the Web Content Accessibility Guidelines define some criterion:
 
 - [[https://www.w3.org/TR/WCAG22/#use-of-color][Use of Color]] (A)
 - Technique G182: Ensuring that additional visual cues are available when text color differences are used to convey information
