@@ -2,6 +2,37 @@
 #+OPTIONS: tags:nil tasks:todo toc:nil
 #+EXCLUDE_TAGS: noexport
 
+* Meeting [2024-09-20 Fr]
+** Attendees
+- [X] Christian Egli (SBS)
+- [X] Jonas Lillqvist (Celia)
+- [ ] Oscar Lagerstrom Carlsson (MTM)
+- [X] Linda Lindhé (MTM)
+** Agenda
+1. Images in Guidelines
+2. Next meeting
+
+** Notes
+*** Images
+- worked through the text and the associated exmple CSS
+*** Questions
+- What is the final format of the guidelines? How do we distribute it?
+- do we need a toc?
+- do we aggregate all the CSS examples into a comprehensive CSS file?
+- what is with the Typeface Appendix?
+  - is it too much?
+  - should it go into a separate document?
+  - it's just an appendix. It can stay as is
+- /Arial/ is not such a great (i.e. accessible) font, because it is
+  missing some glyphs.
+*** General guidelines section
+- should either be dropped or enhanced
+  - why is there a need for CSS?
+  - general principles
+** Next meeting
+- [2024-09-27 Fr 14:00]
+** Action items
+- [ ] Look at Introdction section
 * Meeting [2024-06-18 Di]
 ** Attendees
 - [ ] Alfred Halldorsson (HBS)
