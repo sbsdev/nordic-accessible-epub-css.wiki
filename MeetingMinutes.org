@@ -2,6 +2,101 @@
 #+OPTIONS: tags:nil tasks:todo toc:nil
 #+EXCLUDE_TAGS: noexport
 
+* Meeting [2025-04-01 Di]
+** Attendees
+- [X] Christian Egli (SBS)
+- [X] Jonas Lillqvist (Celia)
+- [X] Oscar Lagerstrom Carlsson (MTM)
+- [X] Linda Lindhé (MTM)
+** Agenda
+1. Status
+   - proposed changes from Linda
+   - the inconsitencies uncovered in the comparison
+   - do we need an example for ~body~?
+   - Can we mark it as 1.0 or "release candidate"?
+2. A common CSS?
+   - does it make sense?
+   - how would that happen (github)?
+3. Status report for IT Forum
+   - do we have anything to show?
+   - what should we show?
+4. Next meeting
+
+** Notes
+*** Status
+- MTM implemented it in their web reader (Lyt 2.0)
+  - they will move to EDRLab web client
+*** Comparison
+- Line spacing
+  - set it for p with exceptions (for headlines, etc)
+  - there is an option to set line spacing in the reader
+  - [X] add an issue
+  - not all readers have this as an option
+    - so a sane default might make sense
+    - [ ] MTM will look into it
+  - possibly mention the fact that this can usually be set in the
+    reader app
+- [X] rename the CSS to ~mtm.css~ to reflect the fact that this is the CSS
+  from MTM and not a approved common css
+- paragraph spacing
+  - browser default is good enough
+- page margin
+  - needed for negative alignment of poems
+- blockquotes
+  - italics is just for MTM
+  - and is kept for backwards compatibility reasons
+- lists
+  - minor difference
+- dl
+  - [X] add an example
+  - use the MTM example
+  - [X] add an issue
+- poem
+  - just MTM specific
+  - for backwards compatibility reasons
+- poem inside blockquote
+  - [ ] MTM will add it to their CSS
+- links
+  - [X] ~*~ could be removed
+- noteref
+  - [X] role should be quoted
+- footnotes
+  - [X] add backlink to examples
+  - [X] change font-size to 85%
+- endnotes
+  - MTM doesn't use it
+- General captions
+  - table captions are not the same as (figure) captions
+  - so the difference is intentional
+- table captions
+  - bold?
+    - so it is styled like a heading
+  - should there be a comment somewhere?
+    - it's just an example
+- Math
+  - [X] add to examples
+*** Common CSS?
+- this was not officially discussed
+- but it seems to be the consensus that there are too many
+  organisation specific or historical layout requirements, that it
+  seems to be impossible to agree on a common CSS
+*** Release candidate
+- yes, it is ready
+- fix above issues
+  - then announce via mail in the group
+  - then create a 1.0 release
+- make it clear that it is an informal document
+  - not a standard
+  - probably not needed to mention this explicitly
+  - it is fine for this release
+- make the links work
+  - [X] maybe export to gh pages?
+** Next meeting
+- after Nordic IT meeting
+- [2025-04-22 Di 10:00]
+
+** Action items
+
 * Meeting [2024-09-20 Fr]
 ** Attendees
 - [X] Christian Egli (SBS)
