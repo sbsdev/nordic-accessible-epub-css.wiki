@@ -2,6 +2,42 @@
 #+OPTIONS: tags:nil tasks:todo toc:nil
 #+EXCLUDE_TAGS: noexport
 
+* Meeting [2025-04-22 Di]
+** Attendees
+- [X] Christian Egli (SBS)
+- [X] Jonas Lillqvist (Celia)
+- [ ] Oscar Lagerstrom Carlsson (MTM)
+- [X] Linda Lindhé (MTM)
+** Agenda
+1. Status
+2. Next meeting
+
+** Notes
+*** Status
+- Linda updated the MTM CSS with rules for line spacing and poem
+  inside blockquotes according to the guidelines.
+- [X] Linda will send the updated CSS to Jonas and Christian
+- The css directory in the repository gives the impression that there
+  is a canonical CSS for all involved organizations. There is not.
+  - [X] Move the css from the ~css~ directory to the ~samples~
+    directory
+  - [X] remove the ~css~ directory
+  - [X] remove the old samples from sls
+*** Release
+- [X] Christian will tag a release (1.0)
+  - [X] change the version number
+  - [X] change the date
+  - [X] tag the release
+- we will not change the format to respec, as that will give the
+  guidelines too much of an official standards look.
+** Next meeting
+- SBS will use the MTM CSS and get some internal feeback
+- Celia will use the MTM CSS for their upcoming EPUB production
+- feedback should be available end of May
+- [2025-06-11 Mi 10:00]
+
+** Action items
+
 * Meeting [2025-04-01 Di]
 ** Attendees
 - [X] Christian Egli (SBS)
@@ -33,7 +69,7 @@
   - [X] add an issue
   - not all readers have this as an option
     - so a sane default might make sense
-    - [ ] MTM will look into it
+    - [X] MTM will look into it
   - possibly mention the fact that this can usually be set in the
     reader app
 - [X] rename the CSS to ~mtm.css~ to reflect the fact that this is the CSS
@@ -55,7 +91,7 @@
   - just MTM specific
   - for backwards compatibility reasons
 - poem inside blockquote
-  - [ ] MTM will add it to their CSS
+  - [X] MTM will add it to their CSS
 - links
   - [X] ~*~ could be removed
 - noteref
