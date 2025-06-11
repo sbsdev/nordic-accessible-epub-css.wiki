@@ -2,6 +2,35 @@
 #+OPTIONS: tags:nil tasks:todo toc:nil
 #+EXCLUDE_TAGS: noexport
 
+* Meeting [2025-06-11 Mi]
+** Attendees
+- [X] Christian Egli (SBS)
+- [X] Jonas Lillqvist (Celia)
+- [ ] Oscar Lagerstrom Carlsson (MTM)
+- [X] Linda Lindhé (MTM)
+** Agenda
+1. Status
+2. Next meeting
+** Notes
+*** Status
+- MTM hs been using the CSS
+  - They have some things that they might change
+    - e.g. the italics in the blockquotes
+- MTM will do usability tests "later in autumn" (probably November)
+- Jonas has created a few sample books
+  - is not really a fan of the red box around the footnotes
+- Christian has created a version of the CSS using less
+  - Jonas says that less is too complicated
+  - the CSS needs to be maintained by people by people who are not
+    developers
+** Next meeting
+- [2025-09-10 Mi 10:00]
+
+** Action items
+- [ ] create the test books
+- [ ] have them tested by usability people
+- [ ] send feedback about tests to group
+
 * Meeting [2025-04-22 Di]
 ** Attendees
 - [X] Christian Egli (SBS)
